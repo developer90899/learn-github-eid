@@ -11,7 +11,7 @@ const colors = [
 // دالة تغيير لون الخلفية
 function changeBackgroundColor() {
     // اختيار لون عشوائي من المصفوفة
-    const randomColor = colors[Math.floor(Math.random() * colors.length)];
+    const randomColor = colors[Math.floor(Math.random() * colors.length + 1)];
     
     // تغيير لون خلفية الصفحة
     document.body.style.backgroundColor = randomColor;
@@ -25,3 +25,4 @@ changeColorBtn.addEventListener('click', changeBackgroundColor);
 
 // رسالة ترحيبية في وحدة التحكم
 console.log('تم تحميل الصفحة بنجاح!');
+console.log("Any thing")
